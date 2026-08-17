@@ -1,0 +1,66 @@
+# Selector legend for the decompiled XHL contracts
+
+heimdall emits `Unresolved_<selector>` / `Event_<topic4>` / `CustomError_<sel>` names.
+Map them with this table (derived from evmole ABI extraction, openchain, on-chain getter probing, and simulation):
+
+- `01e33667` → withdrawToken(address,address,uint256)  [admin]
+- `06f390b1` → sfoxUsdtPair()
+- `0758d924` → dexRouter()
+- `095ea7b3` → approve(address,uint256)
+- `0f23cbaa` → sfoxToken.recycle()? (post-deposit hook)
+- `118cdaa7` → OwnableUnauthorizedAccount(address)
+- `1e4fbdf7` → OwnableInvalidOwner(address)
+- `1f00ca74` → getAmountsIn(uint256,address[])
+- `20e3dbd4` → setConfig(address)
+- `238ac933` → config.signer()
+- `23b872dd` → transferFrom(address,address,uint256)
+- `24e7964a` → withdrawVault()
+- `29edcf13` → config.requireOperator(address)
+- `2aa84ce6` → settlementVault()
+- `3357998a` → isUsed(uint256) view
+- `3836cb11` → userDeposited(uint256->id?) view
+- `38ed1739` → swapExactTokensForTokens(...)
+- `3d5e95f2` → ratioA()
+- `3ee5aeb5` → ReentrancyGuardReentrantCall()
+- `482edb07` → usdtBalance()
+- `5274afe7` → SafeERC20FailedOperation(address)
+- `5577210a` → config.requireAdmin(address)
+- `558a7297` → setOperator(address,bool) [owner]
+- `57d42594` → foxToken()
+- `62de52a8` → redeem2(uint256 id,uint256 amount,uint256,uint256 deadline,bytes sig)  [signer-gated]
+- `6666c146` → param30()
+- `6d70f7ae` → config.isOperator(address)
+- `6f96e99c` → setSigner(address) [owner]
+- `70a08231` → balanceOf(address)
+- `715018a6` → renounceOwnership()
+- `780503ee` → LpExecuted(uint256,uint256,uint256,uint256)
+- `79502c55` → config()
+- `8092be4a` → userDeposited(address)
+- `84b0196e` → eip712Domain()
+- `8a59113e` → PrincipalRedeemed(address,uint256,uint256,uint256)
+- `8be0079c` → OwnershipTransferred(address,address)
+- `8da5cb5b` → owner()
+- `90890809` → Deposited(address,uint256,uint256)
+- `913fdd1a` → view(uint256)
+- `960a60a9` → redeemPrincipal(uint256 id,uint256 amount,uint256,uint256 deadline,bytes sig)  [signer-gated]
+- `96336b30` → payToken()  [USDT]
+- `a9059cbb` → transfer(address,uint256)
+- `aaef5342` → BUILD_TAG()
+- `abe73ef5` → deposit/entry(uint256)
+- `b17da163` → ratioB()
+- `b6b55f25` → deposit(uint256)  [permissionless]
+- `c10fee38` → executeLp(uint256,uint256,uint256)  [operator]
+- `c24c6228` → sfoxToken()  [SFOX]
+- `ca313e56` → isUsed2(uint256) view
+- `d7cd3949` → depositVault()
+- `e5711e8b` → withdrawToken/rescue(address,address,uint256) [admin]
+- `e8e33700` → addLiquidity(...)
+- `ec61e275` → setAll(address x7) [owner]
+- `ed24911d` → getDomainSeparator()
+- `f2fde38b` → transferOwnership(address)
+- `f645eedf` → ECDSAInvalidSignature()
+- `f851a440` → admin()
+- `fce698f7` → ECDSAInvalidSignatureLength(uint256)
+- `fcedffd7` → setRatio(uint256,uint256)  [admin]
+- `fe55892d` → signedWithdraw(uint256,uint256,uint256,bytes sig) [signer-gated]
+- `fe6b0b55` → sfoxBalance()? view

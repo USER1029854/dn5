@@ -1,0 +1,432 @@
+{
+ "ConfigHub_R3_n58": [
+  {
+   "selector": "06f390b1",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "0758d924",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "18fd8424",
+   "arguments": "address",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "199ca2a7",
+   "arguments": "address",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "238ac933",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "24e7964a",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "29edcf13",
+   "arguments": "address",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "2aa84ce6",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "460e5e45",
+   "arguments": "address",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "5577210a",
+   "arguments": "address",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "558a7297",
+   "arguments": "address,bool",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "57d42594",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "6c19e783",
+   "arguments": "address",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "6d70f7ae",
+   "arguments": "address",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "6f96e99c",
+   "arguments": "address",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "704b6c02",
+   "arguments": "address",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "715018a6",
+   "arguments": "",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "8da5cb5b",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "96336b30",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "aaef5342",
+   "arguments": "",
+   "state_mutability": "pure"
+  },
+  {
+   "selector": "b68c3475",
+   "arguments": "address",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "c24c6228",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "cd866f94",
+   "arguments": "address",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "d0d0ed05",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "d7cd3949",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "dea867fa",
+   "arguments": "address",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "e5245a8f",
+   "arguments": "address",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "ec61e275",
+   "arguments": "address,address,address,address,address,address,address",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "f2fde38b",
+   "arguments": "address",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "f72f863b",
+   "arguments": "address",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "f851a440",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "fe560792",
+   "arguments": "address",
+   "state_mutability": "nonpayable"
+  }
+ ],
+ "Zapper_R3_n59": [
+  {
+   "selector": "01e33667",
+   "arguments": "address,address,uint256",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "20e3dbd4",
+   "arguments": "address",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "3836cb11",
+   "arguments": "uint256",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "482edb07",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "715018a6",
+   "arguments": "",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "79502c55",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "8092be4a",
+   "arguments": "address",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "8da5cb5b",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "aaef5342",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "b6b55f25",
+   "arguments": "uint256",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "c10fee38",
+   "arguments": "uint256,uint256,uint256",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "f2fde38b",
+   "arguments": "address",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "fe6b0b55",
+   "arguments": "",
+   "state_mutability": "view"
+  }
+ ],
+ "SettlementVault_R3_n61": [
+  {
+   "selector": "01e33667",
+   "arguments": "address,address,uint256",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "20e3dbd4",
+   "arguments": "address",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "3357998a",
+   "arguments": "uint256",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "3d5e95f2",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "482edb07",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "62de52a8",
+   "arguments": "uint256,uint256,uint256,uint256,bytes",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "6666c146",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "715018a6",
+   "arguments": "",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "79502c55",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "84b0196e",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "8da5cb5b",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "960a60a9",
+   "arguments": "uint256,uint256,uint256,uint256,bytes",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "aaef5342",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "b17da163",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "ca313e56",
+   "arguments": "uint256",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "ed24911d",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "f2fde38b",
+   "arguments": "address",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "fcedffd7",
+   "arguments": "uint256,uint256",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "fe6b0b55",
+   "arguments": "",
+   "state_mutability": "view"
+  }
+ ],
+ "Comp_R3_n60": [
+  {
+   "selector": "01e33667",
+   "arguments": "address,address,uint256",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "20e3dbd4",
+   "arguments": "address",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "482edb07",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "715018a6",
+   "arguments": "",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "79502c55",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "84b0196e",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "8da5cb5b",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "913fdd1a",
+   "arguments": "uint256",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "aaef5342",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "abe73ef5",
+   "arguments": "uint256",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "ed24911d",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "f2fde38b",
+   "arguments": "address",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "fe55892d",
+   "arguments": "uint256,uint256,uint256,bytes",
+   "state_mutability": "nonpayable"
+  }
+ ],
+ "MiningPool_n101": [
+  {
+   "selector": "01e33667",
+   "arguments": "address,address,uint256",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "20e3dbd4",
+   "arguments": "address",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "715018a6",
+   "arguments": "",
+   "state_mutability": "nonpayable"
+  },
+  {
+   "selector": "79502c55",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "8da5cb5b",
+   "arguments": "",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "e3d670d7",
+   "arguments": "address",
+   "state_mutability": "view"
+  },
+  {
+   "selector": "f2fde38b",
+   "arguments": "address",
+   "state_mutability": "nonpayable"
+  }
+ ]
+}

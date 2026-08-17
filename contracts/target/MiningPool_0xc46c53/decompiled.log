@@ -1,0 +1,2 @@
+[2m2026-08-17T20:41:09.767658Z[0m [33m WARN[0m calldata is not a standard size. if decoding fails, consider using the `--truncate-calldata` flag.
+[2m2026-08-17T20:41:09.767699Z[0m [33m WARN[0m couldn't find any resolved matches for '70a08231'

@@ -1,0 +1,11 @@
+{
+ "ContractName": "FOXToken",
+ "CompilerVersion": "v0.8.27+commit.40a35a09",
+ "OptimizationUsed": "1",
+ "Runs": "200",
+ "EVMVersion": "cancun",
+ "LicenseType": "MIT",
+ "Proxy": "0",
+ "Implementation": "",
+ "ConstructorArguments": ""
+}

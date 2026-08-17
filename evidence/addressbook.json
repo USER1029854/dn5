@@ -1,0 +1,35 @@
+{
+  "chain": "bsc", "chainid": 56,
+  "deployer_EOA": "0xc2c34babed71f16b22666c44be92fd58db154b98",
+  "targets_unverified": {
+    "ConfigHub_R3_n58":      "0xe4f4b3fadecbcca62d30d0035d0dd50309c412a2",
+    "Zapper_R3_n59":         "0x0f45ec481ea015f67b7fd97286466f20d82bc982",
+    "Comp_R3_n60":           "0x482b9d04587c77e1d6dc00ff6a3a07830a24e3e5",
+    "SettlementVault_R3_n61":"0x713b5b975d21fc8c182a1cf37daf42709e1ac727",
+    "MiningPool_n101":       "0xc46c53164b25a6876f4f8a854a7869db76f63b45",
+    "Late_n106":             "0x402f771ece7479839224e8ad5fdd87f972a43893",
+    "Late_n109":             "0x91f3b1962481724b1b52ca05898c7846b804011c",
+    "Late_n110":             "0xef3fefb5ba075c23e04b90812a926a5344c056ed"
+  },
+  "targets_verified": {
+    "FOXToken_R3_n63":  "0x5d4f0ce82b04aa42bd4cbc2d4e0d05017592e21e",
+    "SFOXToken_R4_n62": "0x0660ba5aed1b279058b904b190c7186c70cef8a5"
+  },
+  "external": {
+    "USDT_payToken":   "0x55d398326f99059ff775485246999027b3197955",
+    "PancakeRouterV2": "0x10ed43c718714eb63d5aa57b78b54704e256024e",
+    "PancakeFactoryV2":"0xca143ce32fe78f1f7019d7d551a6402fc5350c73",
+    "FOX_USDT_pair":   "0x2ca0e10b5b0fabbb322b8eea98eaaff1bb74a063",
+    "SFOX_USDT_pair":  "0x59de8635e5edcd0cd55ca9d6e8d05a064d79af5f"
+  },
+  "prior_revisions_unverified": {
+    "ConfigHub_R1_n0":  "0x8fbcbcb58123b7e1057b0c43888d41e10a7fb8b4",
+    "Zapper_R1_n1":     "0x7f79b1d4c6c3c854d641777d3897d210686e1f9e",
+    "Comp_R1_n2":       "0x0b7595a5f35b8f88b91d436bec5ba00edf6f008c",
+    "Vault_R1_n3":      "0xbdeaa70b1cac34b1c7572e1fa406824111b26810",
+    "ConfigHub_R2_n31": "0xd4111ef7c6c2e77bebca8a708177f1d388f56dc3",
+    "Zapper_R2_n32":    "0x73bedec8ea359ade4c89a8f5b0c8c1af03e47616",
+    "Comp_R2_n33":      "0xf9d87309e2816a38e50bc4efca531de5bfdac6b5",
+    "Vault_R2_n34":     "0xe9833e698a9d1c4e2841145463b6f186a3cf51e8"
+  }
+}
