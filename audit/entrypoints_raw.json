@@ -1,0 +1,798 @@
+{
+ "ConfigHub (n58) 0xe4f4b3": [
+  {
+   "selector": "06f390b1",
+   "name": "sfoxUsdtPair()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "0758d924",
+   "name": "dexRouter()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "18fd8424",
+   "name": "requireSigner(address)",
+   "args": "address",
+   "mut": "view"
+  },
+  {
+   "selector": "199ca2a7",
+   "name": "setSettlementVault(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "238ac933",
+   "name": "config.signer()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "24e7964a",
+   "name": "withdrawVault()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "29edcf13",
+   "name": "config.requireOperator(address)",
+   "args": "address",
+   "mut": "view"
+  },
+  {
+   "selector": "2aa84ce6",
+   "name": "settlementVault()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "460e5e45",
+   "name": "setDepositVault(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "5577210a",
+   "name": "config.requireAdmin(address)",
+   "args": "address",
+   "mut": "view"
+  },
+  {
+   "selector": "558a7297",
+   "name": "setOperator(address,bool) [owner]",
+   "args": "address,bool",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "57d42594",
+   "name": "foxToken()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "6c19e783",
+   "name": "setSigner(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "6d70f7ae",
+   "name": "config.isOperator(address)",
+   "args": "address",
+   "mut": "view"
+  },
+  {
+   "selector": "6f96e99c",
+   "name": "setSigner(address) [owner]",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "704b6c02",
+   "name": "setAdmin(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "715018a6",
+   "name": "renounceOwnership()",
+   "args": "",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "8da5cb5b",
+   "name": "owner()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "96336b30",
+   "name": "payToken()  [USDT]",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "aaef5342",
+   "name": "BUILD_TAG()",
+   "args": "",
+   "mut": "pure"
+  },
+  {
+   "selector": "b68c3475",
+   "name": "unknown",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "c24c6228",
+   "name": "sfoxToken()  [SFOX]",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "cd866f94",
+   "name": "setWithdrawVault(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "d0d0ed05",
+   "name": "withdrawVault()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "d7cd3949",
+   "name": "depositVault()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "dea867fa",
+   "name": "unknown",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "e5245a8f",
+   "name": "setSfoxUsdtPair(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "ec61e275",
+   "name": "setAll(address x7) [owner]",
+   "args": "address,address,address,address,address,address,address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "f2fde38b",
+   "name": "transferOwnership(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "f72f863b",
+   "name": "setDexRouter(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "f851a440",
+   "name": "admin()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "fe560792",
+   "name": "setStakingVault(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  }
+ ],
+ "DepositVault (n59) 0x0f45ec": [
+  {
+   "selector": "01e33667",
+   "name": "withdrawToken(address,address,uint256)  [admin]",
+   "args": "address,address,uint256",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "20e3dbd4",
+   "name": "setConfig(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "3836cb11",
+   "name": "userDeposited(uint256->id?) view",
+   "args": "uint256",
+   "mut": "view"
+  },
+  {
+   "selector": "482edb07",
+   "name": "usdtBalance()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "715018a6",
+   "name": "renounceOwnership()",
+   "args": "",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "79502c55",
+   "name": "config()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "8092be4a",
+   "name": "userDeposited(address)",
+   "args": "address",
+   "mut": "view"
+  },
+  {
+   "selector": "8da5cb5b",
+   "name": "owner()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "aaef5342",
+   "name": "BUILD_TAG()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "b6b55f25",
+   "name": "deposit(uint256)  [permissionless]",
+   "args": "uint256",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "c10fee38",
+   "name": "executeLp(uint256,uint256,uint256)  [operator]",
+   "args": "uint256,uint256,uint256",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "f2fde38b",
+   "name": "transferOwnership(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "fe6b0b55",
+   "name": "sfoxBalance()? view",
+   "args": "",
+   "mut": "view"
+  }
+ ],
+ "SettlementVault (n61) 0x713b5b": [
+  {
+   "selector": "01e33667",
+   "name": "withdrawToken(address,address,uint256)  [admin]",
+   "args": "address,address,uint256",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "20e3dbd4",
+   "name": "setConfig(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "3357998a",
+   "name": "isUsed(uint256) view",
+   "args": "uint256",
+   "mut": "view"
+  },
+  {
+   "selector": "3d5e95f2",
+   "name": "ratioA()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "482edb07",
+   "name": "usdtBalance()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "62de52a8",
+   "name": "redeem2(uint256 id,uint256 amount,uint256,uint256 deadline,bytes sig)  [signer-gated]",
+   "args": "uint256,uint256,uint256,uint256,bytes",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "6666c146",
+   "name": "param30()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "715018a6",
+   "name": "renounceOwnership()",
+   "args": "",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "79502c55",
+   "name": "config()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "84b0196e",
+   "name": "eip712Domain()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "8da5cb5b",
+   "name": "owner()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "960a60a9",
+   "name": "redeemPrincipal(uint256 id,uint256 amount,uint256,uint256 deadline,bytes sig)  [signer-gated]",
+   "args": "uint256,uint256,uint256,uint256,bytes",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "aaef5342",
+   "name": "BUILD_TAG()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "b17da163",
+   "name": "ratioB()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "ca313e56",
+   "name": "isUsed2(uint256) view",
+   "args": "uint256",
+   "mut": "view"
+  },
+  {
+   "selector": "ed24911d",
+   "name": "getDomainSeparator()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "f2fde38b",
+   "name": "transferOwnership(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "fcedffd7",
+   "name": "setRatio(uint256,uint256)  [admin]",
+   "args": "uint256,uint256",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "fe6b0b55",
+   "name": "sfoxBalance()? view",
+   "args": "",
+   "mut": "view"
+  }
+ ],
+ "WithdrawVault (n60) 0x482b9d": [
+  {
+   "selector": "01e33667",
+   "name": "withdrawToken(address,address,uint256)  [admin]",
+   "args": "address,address,uint256",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "20e3dbd4",
+   "name": "setConfig(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "482edb07",
+   "name": "usdtBalance()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "715018a6",
+   "name": "renounceOwnership()",
+   "args": "",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "79502c55",
+   "name": "config()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "84b0196e",
+   "name": "eip712Domain()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "8da5cb5b",
+   "name": "owner()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "913fdd1a",
+   "name": "view(uint256)",
+   "args": "uint256",
+   "mut": "view"
+  },
+  {
+   "selector": "aaef5342",
+   "name": "BUILD_TAG()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "abe73ef5",
+   "name": "deposit/entry(uint256)",
+   "args": "uint256",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "ed24911d",
+   "name": "getDomainSeparator()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "f2fde38b",
+   "name": "transferOwnership(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "fe55892d",
+   "name": "signedWithdraw(uint256,uint256,uint256,bytes sig) [signer-gated]",
+   "args": "uint256,uint256,uint256,bytes",
+   "mut": "nonpayable"
+  }
+ ],
+ "MiningPool (n101) 0xc46c53": [
+  {
+   "selector": "01e33667",
+   "name": "withdrawToken(address,address,uint256)  [admin]",
+   "args": "address,address,uint256",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "20e3dbd4",
+   "name": "setConfig(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "715018a6",
+   "name": "renounceOwnership()",
+   "args": "",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "79502c55",
+   "name": "config()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "8da5cb5b",
+   "name": "owner()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "e3d670d7",
+   "name": "balance(address)",
+   "args": "address",
+   "mut": "view"
+  },
+  {
+   "selector": "f2fde38b",
+   "name": "transferOwnership(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  }
+ ],
+ "ClaimRouter (n109) 0x91f3b1": [
+  {
+   "selector": "08fe486d",
+   "name": "unknown",
+   "args": "",
+   "mut": "pure"
+  },
+  {
+   "selector": "1864d8b6",
+   "name": "unknown",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "191a8bf7",
+   "name": "unknown",
+   "args": "uint256",
+   "mut": "view"
+  },
+  {
+   "selector": "199ca2a7",
+   "name": "setSettlementVault(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "20e3dbd4",
+   "name": "setConfig(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "2aa84ce6",
+   "name": "settlementVault()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "326d62af",
+   "name": "unknown",
+   "args": "uint256,uint256,uint256,uint256,uint256,uint256,bytes,bytes,bytes",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "469a356a",
+   "name": "unknown",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "715018a6",
+   "name": "renounceOwnership()",
+   "args": "",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "79502c55",
+   "name": "config()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "84b0196e",
+   "name": "eip712Domain()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "8da5cb5b",
+   "name": "owner()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "e5711e8b",
+   "name": "withdrawToken/rescue(address,address,uint256) [admin]",
+   "args": "address,address,uint256",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "f2fde38b",
+   "name": "transferOwnership(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  }
+ ],
+ "ClaimRouter (n110) 0xef3fef": [
+  {
+   "selector": "08fe486d",
+   "name": "unknown",
+   "args": "",
+   "mut": "pure"
+  },
+  {
+   "selector": "0dd403c0",
+   "name": "unknown",
+   "args": "uint256",
+   "mut": "view"
+  },
+  {
+   "selector": "1864d8b6",
+   "name": "unknown",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "191a8bf7",
+   "name": "unknown",
+   "args": "uint256",
+   "mut": "view"
+  },
+  {
+   "selector": "199ca2a7",
+   "name": "setSettlementVault(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "20e3dbd4",
+   "name": "setConfig(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "25cdb5b5",
+   "name": "unknown",
+   "args": "uint256,uint256,uint256,uint256,uint256,uint256,bytes,bytes,bytes",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "2aa84ce6",
+   "name": "settlementVault()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "326d62af",
+   "name": "unknown",
+   "args": "uint256,uint256,uint256,uint256,uint256,uint256,bytes,bytes,bytes",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "469a356a",
+   "name": "unknown",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "4b5f2055",
+   "name": "unknown",
+   "args": "",
+   "mut": "pure"
+  },
+  {
+   "selector": "715018a6",
+   "name": "renounceOwnership()",
+   "args": "",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "79502c55",
+   "name": "config()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "84b0196e",
+   "name": "eip712Domain()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "8da5cb5b",
+   "name": "owner()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "e5711e8b",
+   "name": "withdrawToken/rescue(address,address,uint256) [admin]",
+   "args": "address,address,uint256",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "f2fde38b",
+   "name": "transferOwnership(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  }
+ ],
+ "TradeVault (n106) 0x402f77": [
+  {
+   "selector": "0384a789",
+   "name": "unknown",
+   "args": "address,uint8,uint256",
+   "mut": "view"
+  },
+  {
+   "selector": "0873c6ec",
+   "name": "unknown",
+   "args": "",
+   "mut": "pure"
+  },
+  {
+   "selector": "1f0c57fc",
+   "name": "unknown",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "20e3dbd4",
+   "name": "setConfig(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "35f532b1",
+   "name": "unknown",
+   "args": "uint8,uint256,uint256,uint256,uint256,bytes",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "45596e2e",
+   "name": "unknown",
+   "args": "uint256",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "715018a6",
+   "name": "renounceOwnership()",
+   "args": "",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "79502c55",
+   "name": "config()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "84b0196e",
+   "name": "eip712Domain()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "8da5cb5b",
+   "name": "owner()",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "978bbdb9",
+   "name": "unknown",
+   "args": "",
+   "mut": "view"
+  },
+  {
+   "selector": "aaef5342",
+   "name": "BUILD_TAG()",
+   "args": "",
+   "mut": "pure"
+  },
+  {
+   "selector": "ad8f3467",
+   "name": "unknown",
+   "args": "address",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "e5711e8b",
+   "name": "withdrawToken/rescue(address,address,uint256) [admin]",
+   "args": "address,address,uint256",
+   "mut": "nonpayable"
+  },
+  {
+   "selector": "f2fde38b",
+   "name": "transferOwnership(address)",
+   "args": "address",
+   "mut": "nonpayable"
+  }
+ ]
+}

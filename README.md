@@ -149,6 +149,10 @@ contracts/
   external/                  USDT, Pancake router/factory/pairs (verified)
   related/                   Late_* routers (recovered)
   prior_revisions/           superseded R1/R2 bytecode
+audit/
+  AUDIT.md                  security audit: model, verdict, secrets check, off-chain boundary
+  entry-points.md           Artifact 1 — all 130 entry points, each with guard + non-exploitability
+  state-dependency-map.md   Artifact 2 — writes/reads, compositions, repetition & boundary cases
 state/
   authority.md   roles, operator membership, current custody & approvals
   config.md      live ConfigHub map + component parameters
